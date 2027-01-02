@@ -14,7 +14,7 @@ Maintained fork of [minio/crc64nvme](https://github.com/minio/crc64nvme). It app
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, Computes CRC64 checksums accelerated with carryless multiplication (CLMUL/SIMD) to verify NVMe direct attached storage payloads at line rate.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, Computes CRC64 checksums accelerated with carryless multiplication (CLMUL/SIMD) to verify NVMe direct attached storage payloads at line rate.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
